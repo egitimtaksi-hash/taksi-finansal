@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/taksi-finansal/static/js/main.ff7145a2.js",
+    "index.html": "/taksi-finansal/index.html",
+    "main.ff7145a2.js.map": "/taksi-finansal/static/js/main.ff7145a2.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.ff7145a2.js"
+  ]
+}
